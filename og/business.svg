@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Buy LLC Accounts — Verified Business Profiles">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241022"/>
+      <stop offset="100%" stop-color="#3a1536"/>
+    </linearGradient>
+    <linearGradient id="aw" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#902f8c"/>
+      <stop offset="100%" stop-color="#eed27a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1010" cy="300" r="240" fill="#902f8c" opacity="0.08"/>
+  <circle cx="1010" cy="300" r="170" fill="#902f8c" opacity="0.07"/>
+  <rect x="880" y="170" width="43" height="56" fill="#902f8c"/><rect x="923" y="170" width="43" height="56" fill="#ffffff"/><rect x="967" y="170" width="43" height="56" fill="#902f8c"/><rect x="1010" y="170" width="43" height="56" fill="#ffffff"/><rect x="1053" y="170" width="43" height="56" fill="#902f8c"/><rect x="1097" y="170" width="43" height="56" fill="#ffffff"/><circle cx="902" cy="226" r="22" fill="#902f8c"/><circle cx="945" cy="226" r="22" fill="#ffffff"/><circle cx="988" cy="226" r="22" fill="#902f8c"/><circle cx="1032" cy="226" r="22" fill="#ffffff"/><circle cx="1075" cy="226" r="22" fill="#902f8c"/><circle cx="1118" cy="226" r="22" fill="#ffffff"/>
+  <rect x="880" y="250" width="260" height="190" rx="18" fill="#ffffff" opacity="0.97"/>
+  <rect x="908" y="278" width="150" height="18" rx="9" fill="#902f8c"/>
+  <rect x="908" y="312" width="204" height="12" rx="6" fill="#c9a8bd"/>
+  <rect x="908" y="336" width="164" height="12" rx="6" fill="#c9a8bd"/>
+  <rect x="908" y="368" width="204" height="40" rx="10" fill="#f3e3ee"/>
+  <text x="928" y="396" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#6d1f6a">Verified · Certified</text>
+  <circle cx="1080" cy="400" r="34" fill="#eed27a"/>
+  <path d="M 1064.7 400 l 10.2 10.88 l 21.08 -21.08" stroke="#241022" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="96" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#b04aa8" letter-spacing="6">BUY LLC ACCOUNTS</text>
+  <rect x="72" y="120" width="120" height="5" fill="#eed27a"/>
+<text x="72" y="330" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" fill="#FFFFFF" letter-spacing="-1">Verified Business</text><text x="72" y="408" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" fill="#FFFFFF" letter-spacing="-1">Profiles</text>
+  <text x="72" y="522" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#e8cfe4" opacity="0.92">Certificate included · Same-day handover · Warranty included</text>
+  <text x="72" y="566" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#eed27a">buyllcaccounts.shop</text>
+</svg>
